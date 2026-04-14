@@ -4,7 +4,8 @@ class CounterFunctionsScreen extends StatefulWidget {
   const CounterFunctionsScreen({super.key});
 
   @override
-  State<CounterFunctionsScreen> createState() => _CounterFunctionsScreenState();
+  State<CounterFunctionsScreen> createState() =>
+      _CounterFunctionsScreenState();
 }
 
 class _CounterFunctionsScreenState extends State<CounterFunctionsScreen> {
@@ -35,7 +36,6 @@ class _CounterFunctionsScreenState extends State<CounterFunctionsScreen> {
           ),
         ],
       ),
-
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
@@ -54,7 +54,6 @@ class _CounterFunctionsScreenState extends State<CounterFunctionsScreen> {
           ],
         ),
       ),
-
       floatingActionButton: Column(
         mainAxisAlignment: MainAxisAlignment.end,
         children: [
